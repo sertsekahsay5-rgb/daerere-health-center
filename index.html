@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ti">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Daerere Health Center - Health services and community health education.">
+  <title>Daerere Health Center | ዳዓረረ ጥዕና ጣብያ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">✚</span><span>DAERERE<br><small>HEALTH CENTER</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+      <a href="#updates">Health News</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="lang" id="langToggle">ትግርኛ</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow" data-ti="ዳዕረረ ጥዕና ጣብያ" data-en="DAERERE HEALTH CENTER">DAERERE HEALTH CENTER</p>
+        <h1 data-ti="ጥዕና ማሕበረሰብና፣ ቀዳምነትና" data-en="Your Community's Health, Our Priority">Your Community's Health, Our Priority</h1>
+        <p data-ti="ንማሕበረሰብና ተበጻሒ፣ ጽሬቱ ዝሓለወን ተኣማኒን ኣገልግሎት ጥዕና።" data-en="Accessible, quality and trusted healthcare services for our community.">Accessible, quality and trusted healthcare services for our community.</p>
+        <a class="primary-btn" href="#services" data-ti="ኣገልግሎታትና ርአ" data-en="Explore our services">Explore our services</a>
+      </div>
+      <div class="hero-symbol" aria-hidden="true">✚</div>
+    </section>
+
+    <section class="section intro" id="about">
+      <p class="eyebrow">WELCOME</p>
+      <h2 data-ti="እንቋዕ ናብ ዳዕረረ ጥዕና ጣብያ ብደሓን መጻእኩም" data-en="Welcome to Daerere Health Center">Welcome to Daerere Health Center</h2>
+      <p data-ti="እዚ ወብሳይት ብዛዕባ ኣገልግሎታት ጥዕና፣ ምኽሪ ጥዕናን ሓበሬታ ማሕበረሰብን ንምክፋል ተዳልዩ።" data-en="This website shares information about our health services, health education and community updates.">This website shares information about our health services, health education and community updates.</p>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-heading"><div><p class="eyebrow">OUR DEPARTMENTS</p><h2 data-ti="ኣገልግሎታትና" data-en="Our Services">Our Services</h2></div><span class="live-pill" id="dbStatus">Website preview</span></div>
+      <div class="service-grid" id="departmentList">
+        <article class="service-card"><span>＋</span><h3>OPD</h3><p>Outpatient Department</p></article>
+        <article class="service-card"><span>♡</span><h3>U5 OPD</h3><p>Under-five outpatient care</p></article>
+        <article class="service-card"><span>✚</span><h3>OTP</h3><p>Outpatient Therapeutic Programme</p></article>
+        <article class="service-card"><span>母</span><h3>MCH</h3><p>Maternal and Child Health</p></article>
+        <article class="service-card"><span>◉</span><h3>EPI</h3><p>Immunization services</p></article>
+        <article class="service-card"><span>＋</span><h3>Laboratory</h3><p>Laboratory services</p></article>
+        <article class="service-card"><span>✚</span><h3>Pharmacy</h3><p>Medicine services</p></article>
+        <article class="service-card"><span>♥</span><h3>Health Education</h3><p>Community health information</p></article>
+      </div>
+    </section>
+
+    <section class="section updates" id="updates">
+      <p class="eyebrow">LATEST INFORMATION</p><h2 data-ti="ሓደሽቲ ሓበሬታታት" data-en="Health News & Updates">Health News & Updates</h2>
+      <div id="updatesList" class="updates-box">Updates will appear here when connected to Firestore.</div>
+    </section>
+
+    <section class="contact" id="contact"><div><p class="eyebrow">CONTACT</p><h2 data-ti="ምሳና ርክብ ግበሩ" data-en="Get in Touch">Get in Touch</h2><p>Daerere Health Center · Dogua Tembien Woreda · Tigray, Ethiopia</p></div><a class="primary-btn" href="#home">Back to top ↑</a></section>
+  </main>
+  <footer>© <span id="year"></span> Daerere Health Center. <span data-ti="ኩሉ መሰላት ዝተሓለወ እዩ።" data-en="All rights reserved.">All rights reserved.</span><p class="privacy">Please do not publish patient names, photos or private medical information on this public website.</p></footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
