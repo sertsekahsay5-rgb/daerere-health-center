@@ -1,65 +1,358 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="ti">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Daerere Health Center - Health services and community health education.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#145c3a">
+  <meta name="description" content="Daerere Health Center provides healthcare services, health education and community health information in Dogua Tembien, Tigray, Ethiopia.">
   <title>Daerere Health Center | ዳዓረረ ጥዕና ጣብያ</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- HEADER -->
   <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">✚</span><span>DAERERE<br><small>HEALTH CENTER</small></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-    <nav id="mainNav">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
-      <a href="#updates">Health News</a><a href="#contact">Contact</a>
-    </nav>
-    <button class="lang" id="langToggle">ትግርኛ</button>
+    <div class="header-inner">
+
+      <a class="brand" href="#home" aria-label="Daerere Health Center">
+        <span class="brand-name">
+          DAERERE
+          <small>HEALTH CENTER</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle"
+        type="button" aria-label="Open navigation"
+        aria-expanded="false" aria-controls="mainNav">
+        ☰
+      </button>
+
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#home" data-ti="መእተዊ" data-en="Home">Home</a>
+        <a href="#about" data-ti="ብዛዕባና" data-en="About">About</a>
+        <a href="#services" data-ti="ኣገልግሎታት" data-en="Services">Services</a>
+        <a href="#education" data-ti="ትምህርቲ ጥዕና" data-en="Health Education">Health Education</a>
+        <a href="#updates" data-ti="ሓበሬታትን" data-en="News">News</a>
+        <a href="#contact" data-ti="ርክብ" data-en="Contact">Contact</a>
+      </nav>
+
+      <button class="lang" id="langToggle" type="button">
+        ትግርኛ
+      </button>
+
+    </div>
   </header>
 
-  <main>
+  <main id="main-content">
+
+    <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-content">
-        <p class="eyebrow" data-ti="ዳዓረረ ጥዕና ጣብያ" data-en="DAERERE HEALTH CENTER">DAERERE HEALTH CENTER</p>
-        <h1 data-ti="ጥዕና ማሕበረሰብና፣ ቀዳምነት ንህብ" data-en="Your Community's Health, Our Priority">Your Community's Health, Our Priority</h1>
-        <p data-ti="ንማሕበረሰብና ተበፃሒ፣ ፅሬቱ ዝሓለወን ተኣማኒን ኣገልግሎት ጥዕና።" data-en="Accessible, quality and trusted healthcare services for our community.">Accessible, quality and trusted healthcare services for our community.</p>
-        <a class="primary-btn" href="#services" data-ti="ኣገልግሎታትና ረአዩ" data-en="Explore our services">Explore our services</a>
+
+        <p class="eyebrow"
+          data-ti="ዳዓረረ ጥዕና ጣብያ"
+          data-en="WELCOME TO DAERERE HEALTH CENTER">
+          WELCOME TO DAERERE HEALTH CENTER
+        </p>
+
+        <h1
+          data-ti="ጥዕና ማሕበረሰብና፣ ቀዳምነትና ንህብ"
+          data-en="Your Community's Health, Our Priority">
+          Your Community's Health, Our Priority
+        </h1>
+
+        <p class="hero-description"
+          data-ti="ተበፃሒ፣ ፅሬቱ ዝሓለወን ተኣማኒን ኣገልግሎት ጥዕና ንኹሉ ማሕበረሰብና።"
+          data-en="Accessible, quality and trusted healthcare services for every member of our community.">
+          Accessible, quality and trusted healthcare services for every member of our community.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#services" class="primary-btn"
+            data-ti="ኣገልግሎታትና ረአዩ"
+            data-en="Explore Our Services">
+            Explore Our Services
+          </a>
+
+          <a href="#about" class="secondary-btn"
+            data-ti="ብዛዕባና ፍለጡ"
+            data-en="Learn About Us">
+            Learn About Us
+          </a>
+        </div>
+
       </div>
-      <div class="hero-symbol" aria-hidden="true">✚</div>
     </section>
 
+    <!-- ABOUT -->
     <section class="section intro" id="about">
-      <p class="eyebrow">WELCOME</p>
-      <h2 data-ti="እንኻዕ ናብ ዳዓረረ ጥዕና ጣብያ ብደሓና መፃእኩም" data-en="Welcome to Daerere Health Center">Welcome to Daerere Health Center</h2>
-      <p data-ti="እዚ ወብሳይት ብዛዕባ ኣገልግሎታት ጥዕና፣ ምኽሪ ጥዕናን ሓበሬታ ማሕበረሰብን ንምክፋል ዝተዳለየ።" data-en="This website shares information about our health services, health education and community updates.">This website shares information about our health services, health education and community updates.</p>
-    </section>
 
-    <section class="section services" id="services">
-      <div class="section-heading"><div><p class="eyebrow">OUR DEPARTMENTS</p><h2 data-ti="ኣገልግሎታትና" data-en="Our Services">Our Services</h2></div><span class="live-pill" id="dbStatus">Website preview</span></div>
-      <div class="service-grid" id="departmentList">
-        <article class="service-card"><span>＋</span><h3>OPD</h3><p>Outpatient Department</p></article>
-        <article class="service-card"><span>♡</span><h3>U5 OPD</h3><p>Under-five outpatient care</p></article>
-        <article class="service-card"><span>✚</span><h3>OTP</h3><p>Outpatient Therapeutic Programme</p></article>
-        <article class="service-card"><span>母</span><h3>MCH</h3><p>Maternal and Child Health</p></article>
-        <article class="service-card"><span>◉</span><h3>EPI</h3><p>Immunization services</p></article>
-        <article class="service-card"><span>＋</span><h3>Laboratory</h3><p>Laboratory services</p></article>
-        <article class="service-card"><span>✚</span><h3>Pharmacy</h3><p>Medicine services</p></article>
-        <article class="service-card"><span>♥</span><h3>Health Education</h3><p>Community health information</p></article>
+      <p class="eyebrow"
+        data-ti="ብዛዕባ ትካልና"
+        data-en="ABOUT OUR CENTER">
+        ABOUT OUR CENTER
+      </p>
+
+      <h2
+        data-ti="እንኻዕ ናብ ዳዕረረ ጥዕና ጣብያ ዉብሳይት ብዳሕና መፃእኩም"
+        data-en="Welcome to Daerere Health Center">
+        Welcome to Daerere Health Center
+      </h2>
+
+      <p
+        data-ti="ዳዓረረ ጥዕና ጣብያ ንማሕበረሰብ ተበፃሒ፣ ፅሬቱ ዝሓለወን ተኣማኒን ኣገልግሎት ጥዕና ንምሃብ ዝሰርሕ ትካል እዩ። ኣብዚ ወብሳይት ብዛዕባ ኣገልግሎታትና፣ ትምህርታዊ ጥዕናን ሓበሬታ ማሕበረሰብን ክትረኽቡ ትኽእሉ።"
+        data-en="Daerere Health Center is committed to providing accessible, quality and trusted healthcare services to the community. This website provides information about our services, health education and community activities.">
+        Daerere Health Center is committed to providing accessible, quality and trusted healthcare services to the community. This website provides information about our services, health education and community activities.
+      </p>
+
+      <div class="about-highlights">
+
+        <article class="service-card">
+          <h3 data-ti="ዕላማና" data-en="Our Mission">Our Mission</h3>
+          <p data-ti="ፅሬቱ ዝሓለወ ኣገልግሎት ጥዕና ንማሕበረሰብና ምቕራብ።"
+             data-en="To provide quality healthcare services to our community.">
+            To provide quality healthcare services to our community.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3 data-ti="ራእይና" data-en="Our Vision">Our Vision</h3>
+          <p data-ti="ጥዕኑኡ ዝሓለወ ማሕበረሰብ ንምህናፅ ምስራሕ።"
+             data-en="Working towards a healthier community.">
+            Working towards a healthier community.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <h3 data-ti="ክብርታትና" data-en="Our Values">Our Values</h3>
+          <p data-ti="ኣኽብሮት፣ ሓላፍነት፣ ርህራሄን ተኣማንነትን።"
+             data-en="Respect, responsibility, compassion and integrity.">
+            Respect, responsibility, compassion and integrity.
+          </p>
+        </article>
+
       </div>
     </section>
 
-    <section class="section updates" id="updates">
-      <p class="eyebrow">LATEST INFORMATION</p><h2 data-ti="ሓደሽቲ ሓበሬታታት" data-en="Health News & Updates">Health News & Updates</h2>
-      <div id="updatesList" class="updates-box">Updates will appear here when connected to Firestore.</div>
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"
+            data-ti="ክፍልታት ጥዕናና"
+            data-en="OUR DEPARTMENTS">
+            OUR DEPARTMENTS
+          </p>
+
+          <h2
+            data-ti="ኣገልግሎታትና"
+            data-en="Our Health Services">
+            Our Health Services
+          </h2>
+
+          <p
+            data-ti="ኣብ ጥዕና ማሕበረሰብ ዘተኮሩ ኣገልግሎታት።"
+            data-en="Healthcare services focused on the wellbeing of our community.">
+            Healthcare services focused on the wellbeing of our community.
+          </p>
+        </div>
+
+        <span class="live-pill" id="dbStatus">Our Departments</span>
+      </div>
+
+      <div class="service-grid" id="departmentList">
+
+        <article class="service-card">
+          <span aria-hidden="true">＋</span>
+          <h3>OPD</h3>
+          <p data-ti="ክፍሊ ሕክምና ሕሙማት"
+             data-en="Outpatient Department">
+            Outpatient Department
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">♡</span>
+          <h3>U5 OPD</h3>
+          <p data-ti="ክፍሊ ሕክምና ትሕቲ ሓሙሽተ ዓመት"
+             data-en="Under-five outpatient care">
+            Under-five outpatient care
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">✚</span>
+          <h3>OTP</h3>
+          <p data-ti="መደብ ምሕካም ሕፅረት ምግቢ"
+             data-en="Outpatient Therapeutic Programme">
+            Outpatient Therapeutic Programme
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">♡</span>
+          <h3>MCH</h3>
+          <p data-ti="ኣገልግሎት ጥዕና ኣዴታትን ህፃናትን"
+             data-en="Maternal and Child Health">
+            Maternal and Child Health
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">◉</span>
+          <h3>EPI</h3>
+          <p data-ti="ኣገልግሎት ክታበት"
+             data-en="Expanded Programme on Immunization">
+            Expanded Programme on Immunization
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">＋</span>
+          <h3>Laboratory</h3>
+          <p data-ti="ኣገልግሎት ላቦራቶሪ"
+             data-en="Laboratory Services">
+            Laboratory Services
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">＋</span>
+          <h3>Pharmacy</h3>
+          <p data-ti="ኣገልግሎት ፋርማሲ"
+             data-en="Medicine and Pharmacy Services">
+            Medicine and Pharmacy Services
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span aria-hidden="true">♥</span>
+          <h3>Health Education</h3>
+          <p data-ti="ትምህርቲ ጥዕና ማሕበረሰብ"
+             data-en="Community Health Education">
+            Community Health Education
+          </p>
+        </article>
+
+      </div>
     </section>
 
-    <section class="contact" id="contact"><div><p class="eyebrow">CONTACT</p><h2 data-ti="ምሳና ርክብ ግበሩ" data-en="Get in Touch">Get in Touch</h2><p>Daerere Health Center · Dogua Tembien Woreda · Tigray, Ethiopia</p></div><a class="primary-btn" href="#home">Back to top ↑</a></section>
-  </main>
-  <footer>© <span id="year"></span> Daerere Health Center. <span data-ti="ኩሉ መሰላት ዝተሓለወ እዩ።" data-en="All rights reserved.">All rights reserved.</span><p class="privacy">Please do not publish patient names, photos or private medical information on this public website.</p></footer>
+    <!-- HEALTH EDUCATION -->
+    <section class="section education" id="education">
 
+      <p class="eyebrow"
+        data-ti="ፍልጠት ጥዕና"
+        data-en="HEALTH KNOWLEDGE">
+        HEALTH KNOWLEDGE
+      </p>
+
+      <h2
+        data-ti="ጥዕና ብፍልጠት ይጅምር"
+        data-en="Health Begins with Knowledge">
+        Health Begins with Knowledge
+      </h2>
+
+      <p
+        data-ti="ትኽክለኛ ሓበሬታ ጥዕና ንምርካብ፣ ሕማማት ንምክልኻልን ጥዕና ስድራቤት ንምሕላውን እዚ ክፍሊ ተዳልዩ።"
+        data-en="Learn about disease prevention, maternal and child health, nutrition, immunization and healthy living through reliable health information.">
+        Learn about disease prevention, maternal and child health, nutrition, immunization and healthy living through reliable health information.
+      </p>
+
+      <a href="#updates" class="primary-btn"
+        data-ti="ሓደሽቲ ሓበሬታታት ረአዩ"
+        data-en="View Health Updates">
+        View Health Updates
+      </a>
+
+    </section>
+
+    <!-- NEWS -->
+    <section class="section updates" id="updates">
+
+      <p class="eyebrow"
+        data-ti="ሓደሽቲ ሓበሬታታት"
+        data-en="LATEST INFORMATION">
+        LATEST INFORMATION
+      </p>
+
+      <h2
+        data-ti="ዜናን ሓበሬታን"
+        data-en="Health News & Updates">
+        Health News & Updates
+      </h2>
+
+      <p
+        data-ti="ካብ ጥዕና ጣብያና ዝወጽኡ ሓደሽቲ ሓበሬታት ጥዕና።"
+        data-en="Announcements, health news and community information from our health center.">
+        Announcements, health news and community information from our health center.
+      </p>
+
+      <div id="updatesList" class="updates-box">
+        Updates will appear here when connected to Firestore.
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+      <div>
+        <p class="eyebrow"
+          data-ti="ርክብ ግበሩ"
+          data-en="GET IN TOUCH">
+          GET IN TOUCH
+        </p>
+
+        <h2
+          data-ti="ምሳና ርክብ ግበሩ"
+          data-en="Contact Daerere Health Center">
+          Contact Daerere Health Center
+        </h2>
+
+        <p>
+          Daerere Health Center<br>
+          Dogua Tembien Woreda<br>
+          Tigray, Ethiopia
+        </p>
+      </div>
+
+      <a href="#home" class="primary-btn"
+        data-ti="ናብ ላዕሊ ተመለስ"
+        data-en="Back to Top ↑">
+        Back to Top ↑
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      © <span id="year"></span> Daerere Health Center.
+      <span data-ti="ኩሉ መሰላት ዝተሓለወ እዩ።"
+        data-en="All rights reserved.">
+        All rights reserved.
+      </span>
+    </p>
+
+    <p class="privacy"
+      data-ti="ናይ ሕሙማት ስም፣ ስእሊ ወይ ምስጢራዊ ሓበሬታ ጥዕና ብዘይ ፍቓድ ኣብዚ ህዝባዊ ወብሳይት ኣይትሕተሙ።"
+      data-en="Please do not publish patient names, photos or private medical information on this public website.">
+      Please do not publish patient names, photos or private medical information on this public website.
+    </p>
+  </footer>
+
+  <!-- FIREBASE -->
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
   <script src="app.js"></script>
+
 </body>
 </html>
+
